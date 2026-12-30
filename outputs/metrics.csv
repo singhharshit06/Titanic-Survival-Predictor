@@ -1,0 +1,7 @@
+Metric,Value
+Accuracy,0.799
+Precision,0.78
+Recall,0.667
+F1 score,0.719
+ROC AUC,0.839
+5-fold CV accuracy (train),0.805
